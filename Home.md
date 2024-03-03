@@ -1,4 +1,4 @@
 Welcome to the personal-wiki wiki!
 
 
-[First page](./other-page)
+[[other page|other-page]]
